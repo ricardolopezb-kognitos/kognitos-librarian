@@ -35,6 +35,20 @@
           "placeholder": "Enter Repo name (e.g., bdk-runtime)"
         }
       ]
+    },
+    {
+      "name": "url-to-namespace",
+      "title": "Kog URL to K8s Namespace",
+      "description": "Convert a Kognitos URL to a Kubernetes namespace and copy to clipboard.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "required": true,
+          "placeholder": "Enter Kognitos URL"
+        }
+      ]
     }
   ],
   "dependencies": {
