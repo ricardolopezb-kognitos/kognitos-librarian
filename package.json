@@ -3,7 +3,7 @@
   "name": "kognitos-bdk-librarian",
   "title": "Kognitos Librarian",
   "description": "Provides fast access to BDK repos.",
-  "icon": "kog.png",
+  "icon": "kog-new-512.png",
   "author": "ricardolopezb-kognitos",
   "owner": "kognitos-integrations",
   "license": "MIT",
@@ -49,6 +49,12 @@
           "placeholder": "Enter Kognitos URL"
         }
       ]
+    },
+    {
+      "name": "see-kognitos-links",
+      "title": "See Kognitos Links",
+      "description": "Browse and open common Kognitos links.",
+      "mode": "view"
     }
   ],
   "dependencies": {
