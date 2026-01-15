@@ -15,19 +15,19 @@ type LinkGroup = {
 // TODO: Customize these groups and links with the URLs and labels you want
 const LINK_GROUPS: LinkGroup[] = [
   {
-    title: "Apps",
+    title: "Apps (US)",
     icon: "kog-new.png",
     links: [
       {
-        title: "Kognitos App - Dev",
+        title: "Kognitos - Dev",
         url: "https://app.us-1.dev.kognitos.com/",
       },
       {
-        title: "Kognitos App - Staging",
+        title: "Kognitos - Staging",
         url: "https://app.us-1.stg.kognitos.com/",
       },
       {
-        title: "Kognitos App - Prod",
+        title: "Kognitos - Prod",
         url: "https://app.us-1.kognitos.com/",
       },
     ],

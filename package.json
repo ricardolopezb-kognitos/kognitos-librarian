@@ -52,7 +52,7 @@
     },
     {
       "name": "see-kognitos-links",
-      "title": "See Kognitos Links",
+      "title": "Open Kognitos Links",
       "description": "Browse and open common Kognitos links.",
       "mode": "view"
     }
